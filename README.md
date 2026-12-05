@@ -16,6 +16,7 @@ Python, Pandas, NumPy, Matplotlib, and Jupyter Notebook.
 - Investigate North Harford's success and test similar strategies at other locations.
 
 ## Video Demonstration
+https://drive.google.com/file/d/1zk4Y4WfVK37IrxSaZz5hDe2fM2CmbLZU/view?usp=drive_link
 
 ## Author
 Earl Lacerna | Year Up United – Data Academy
